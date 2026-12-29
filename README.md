@@ -1,40 +1,51 @@
 # Sanon Seetiensuk | CCIE #30052
 
-### An Engineer Still Learning
-**From packets to GPUs — จากเส้นทางของ Packet สู่การทำงานร่วมกันของ GPU**
+**Network Engineering · AI Infrastructure · Business**
 
-[AI Learning Journey](https://sanonccie.github.io/AI-Learning-Journey/) · [GitHub Projects](https://github.com/sanonccie?tab=repositories)
+ผมทำงานด้านเครือข่ายมากว่า 22 ปี เริ่มจากงานไอทีหน้างานและศูนย์ปฏิบัติการเครือข่าย (NOC) ก่อนจะออกแบบและดูแลเครือข่ายโทรคมนาคม ปัจจุบันผมดูแลเครือข่ายและโครงสร้างพื้นฐานด้านความปลอดภัยในภาคการเงินและการธนาคาร
 
----
+I’ve spent more than 22 years in networking. I started in field support and network operations, then designed and ran telecom networks. Today I manage networks and security infrastructure in financial services.
 
-ผมทำงานด้านเครือข่ายมากกว่า 22 ปี จากงานบริการไอทีและ NOC สู่งานออกแบบเครือข่าย โทรคมนาคม และปัจจุบันในสายการเงินและธนาคาร สิ่งที่ได้เรียนรู้ไม่ใช่เพียงการส่ง Packet ให้ถึงปลายทาง แต่คือการรักษาสมดุลระหว่างประสิทธิภาพ ความพร้อมใช้งาน ความเสี่ยง และต้นทุน
+## จากแพ็กเก็ตสู่ GPU · From packets to GPUs
 
-I have spent more than 22 years working with networks, from IT services and network operations to telecommunications and financial services. Engineering has taught me to balance performance, availability, risk and cost.
+ตอนเตรียมสอบ CCIE ผมตามดูว่าแพ็กเก็ตหนึ่งเดินทางผ่านเราเตอร์แต่ละตัวอย่างไร วันนี้ผมกลับมาเรียนคณิตศาสตร์ Python และ Machine Learning ด้วยคำถามใหม่ เมื่อ GPU หลายตัวช่วยกันเทรนโมเดล ข้อมูลเดินทางระหว่างกันอย่างไร แล้วอะไรทำให้ GPU ต้องรอ?
 
-### Back to being a student | กลับมาเป็นนักเรียนอีกครั้ง
+While studying for the CCIE, I traced a single packet from one router to the next. Now I’m studying math, Python, and machine learning to answer a new question. When GPUs train a model together, how does data move between them, and what makes them wait?
 
-สมัยเตรียมสอบ CCIE ผมเรียนรู้ด้วยการติดตาม Packet หนึ่งตัว วันนี้ผมกลับมาเรียนคณิตศาสตร์ Python และ Machine Learning เพื่อทำความเข้าใจว่า GPU หลายตัวทำงานร่วมกันอย่างไร ผมยังเป็นวิศวกรคนเดิมที่อยากเรียนรู้สิ่งใหม่ และเขียนบันทึกเพื่อแบ่งปันสิ่งที่เข้าใจ
+[**รู้จักผมให้มากขึ้น · About Sanon →**](https://sanonccie.github.io/AI-Learning-Journey/About-Sanon.html)
 
-When preparing for my CCIE, I learned by following a packet. Today, I am studying mathematics, Python and machine learning to understand how GPUs work together. I write to learn, not because I already know everything.
+<details>
+<summary><strong>การศึกษาและใบรับรอง · Education &amp; certifications</strong></summary>
 
-### My learning notes | บันทึกการเรียนรู้
+- **Gies College of Business, University of Illinois Urbana-Champaign** — M.S. in Management (in progress). I plan to apply to the iMBA program.
+- **Thammasat University** — M.A. in Career English for International Communication.
+- **Thammasat University** — I received a scholarship to study computer science at the graduate level and left the program to prepare for the CCIE exam in Tokyo.
+- **Suranaree University of Technology** — B.Eng. in Computer Engineering.
+- **Khon Kaen University** — I studied computer science, transferred credits to the petroleum engineering program at Suranaree University of Technology, and later switched to computer engineering.
 
-- [AI Tokenomics: A Network Engineer’s Journey into the Economics of Intelligence](https://sanonccie.github.io/AI-Learning-Journey/AI-Tokenomics-A-Network-Engineers-Perspective.html)
-- [Why Do AI Data Centers Need Four Separate Network Fabrics?](https://sanonccie.github.io/AI-Learning-Journey/Four-Network-Fabrics.html)
-- [Ethernet vs. InfiniBand](https://sanonccie.github.io/AI-Learning-Journey/Ethernet-vs-InfiniBand.html)
+**Certifications** · CCIE #30052 · CCNP · JNCIP-SP · AWS Certified Solutions Architect – Associate
+
+</details>
+
+## บทความ · AI Learning Journey
+
+ผมเขียนเพื่อทบทวนสิ่งที่เรียนและแบ่งปันประสบการณ์จากงานจริง  
+I write to test my understanding and share what I’ve learned on the job.
+
 - [From International Gateway to Autonomous Networks](https://sanonccie.github.io/AI-Learning-Journey/From-IGW-to-Autonomous-Networks.html)
+- [Ethernet vs. InfiniBand](https://sanonccie.github.io/AI-Learning-Journey/Ethernet-vs-InfiniBand.html)
+- [Why Do AI Data Centers Need Four Separate Network Fabrics?](https://sanonccie.github.io/AI-Learning-Journey/Four-Network-Fabrics.html)
+- [AI Tokenomics: A Network Engineer’s Journey into the Economics of Intelligence](https://sanonccie.github.io/AI-Learning-Journey/AI-Tokenomics-A-Network-Engineers-Perspective.html)
 
-### Education & certifications
+[**อ่านบทความทั้งหมด · All articles →**](https://sanonccie.github.io/AI-Learning-Journey/#articles)
 
-- Gies College of Business, University of Illinois Urbana-Champaign — M.S. in Management; MBA pathway
-- Thammasat University — M.A. Career English for International Communication
-- Thammasat University — M.S. in Computer Science studies (scholarship awarded; withdrew to prepare for the Cisco CCIE exam in Tokyo)
-- Suranaree University of Technology — B.Eng. Computer Engineering
-- Khon Kaen University — B.Sc. in Computer Science studies (transferred with credits to SUT’s Petroleum Engineering program)
-- CCIE #30052 · CCNP · JNCIP-SP · AWS Solutions Architect – Associate
+## โปรเจกต์ · Projects
+
+- [**AI 5-Year Calculator**](https://sanonccie.github.io/AI-5Year-Calculator/) — เปรียบเทียบต้นทุนการสร้างระบบ AI เองกับการซื้อบริการตลอด 5 ปี · Compare the five-year costs of building and buying AI.
+- [**Telco AI & Autonomous Networks**](https://github.com/sanonccie/telco-ai-autonomous-networks) — สำรวจบทบาทของ AI ในการดูแลเครือข่ายโทรคมนาคม · Explore how AI can help operate telecom networks.
+
+[ดูโปรเจกต์ทั้งหมด · All repositories →](https://github.com/sanonccie?tab=repositories)
 
 ---
 
 **2027: All in on AI infrastructure.**
-
-Network Engineering · AI Infrastructure · Business
