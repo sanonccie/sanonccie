@@ -28,7 +28,9 @@ When preparing for my CCIE, I learned by following a packet. Today, I am studyin
 
 - Gies College of Business, University of Illinois Urbana-Champaign — M.S. in Management; MBA pathway
 - Thammasat University — M.A. Career English for International Communication
+- Thammasat University — M.S. in Computer Science studies (scholarship awarded; withdrew to prepare for the Cisco CCIE exam in Tokyo)
 - Suranaree University of Technology — B.Eng. Computer Engineering
+- Khon Kaen University — B.Sc. in Computer Science studies (transferred with credits to SUT’s Petroleum Engineering program)
 - CCIE #30052 · CCNP · JNCIP-SP · AWS Solutions Architect – Associate
 
 ---
